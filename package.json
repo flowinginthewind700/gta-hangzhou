@@ -1,0 +1,15 @@
+{
+  "name": "gta-hangzhou",
+  "version": "1.0.0",
+  "license": "MIT",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "manifest": "node tools/generate-manifest.mjs",
+    "verify": "node tools/verify-site.mjs site",
+    "build": "node build.mjs",
+    "verify:deployment": "node tools/verify-deployment.mjs dist site",
+    "dev": "node serve.mjs dist 5191 /gta-hangzhou/",
+    "preview": "node serve.mjs dist 4191 /gta-hangzhou/"
+  }
+}

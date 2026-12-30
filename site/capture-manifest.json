@@ -1,0 +1,513 @@
+{
+  "version": 1,
+  "sourceUrl": "https://gta-hangzhou-v022.vercel.app/",
+  "capturedAt": "2026-12-30T03:35:25.937Z",
+  "includedFiles": 72,
+  "totalIncludedBytes": 280881216,
+  "records": [
+    {
+      "path": "assets/index-DPJqlXo8.js",
+      "url": "https://gta-hangzhou-v022.vercel.app/assets/index-DPJqlXo8.js",
+      "status": 200,
+      "bytes": 1118271,
+      "sha256": "560a948e2225dba11f2db99dead9979ce6c750ce03cf3e97a4d59a187fd3313e"
+    },
+    {
+      "path": "city.json",
+      "url": "https://gta-hangzhou-v022.vercel.app/city.json",
+      "status": 200,
+      "bytes": 3653045,
+      "sha256": "41c1dd18e0c6d29de47deacf49906fd1af41f98a37cc076c208e8cfa89daeca1"
+    },
+    {
+      "path": "index.html",
+      "url": "https://gta-hangzhou-v022.vercel.app/",
+      "status": 200,
+      "bytes": 7621,
+      "sha256": "df1d7dbb63e82bd0613dfc98160f2e47ecbf3abbdb75db245061ccb7739f4bd2"
+    },
+    {
+      "path": "models/astronaut-anim/astronaut-rigged.glb",
+      "url": "https://gta-hangzhou-v022.vercel.app/models/astronaut-anim/astronaut-rigged.glb",
+      "status": 200,
+      "bytes": 6974864,
+      "sha256": "008b8ceebd4a13cbe6dbc0489f4ec326420863ef6b0cac7406579332efce48af"
+    },
+    {
+      "path": "models/astronaut.glb",
+      "url": "https://gta-hangzhou-v022.vercel.app/models/astronaut.glb",
+      "status": 200,
+      "bytes": 20827908,
+      "sha256": "bac05793548643430eee7ebe224ff0ac96589e4aa95fb356d3b31802c82c61ba"
+    },
+    {
+      "path": "models/cars/bus-lod1.glb",
+      "url": "https://gta-hangzhou-v022.vercel.app/models/cars/bus-lod1.glb",
+      "status": 200,
+      "bytes": 268796,
+      "sha256": "9d6aabffc15efcbb872c3a693f9802a17f5c270b5839c09e176c3256a14fd530"
+    },
+    {
+      "path": "models/cars/bus.glb",
+      "url": "https://gta-hangzhou-v022.vercel.app/models/cars/bus.glb",
+      "status": 200,
+      "bytes": 847788,
+      "sha256": "e705c9beb9fcdf853c012785e82c57ea4b38cdc170ef20e5bb40a5939cc466f0"
+    },
+    {
+      "path": "models/cars/motorcycle.glb",
+      "url": "https://gta-hangzhou-v022.vercel.app/models/cars/motorcycle.glb",
+      "status": 200,
+      "bytes": 286560,
+      "sha256": "e33dde5d296a909e23d1e4a9be09d2fe825d6f9ebf542bd64af0c611bba68c44"
+    },
+    {
+      "path": "models/cars/mpv-lod1.glb",
+      "url": "https://gta-hangzhou-v022.vercel.app/models/cars/mpv-lod1.glb",
+      "status": 200,
+      "bytes": 242228,
+      "sha256": "6aaf75ee727f1e276bacc845cf8d8070d6b2e47800d1931dbc43f31580dbdd94"
+    },
+    {
+      "path": "models/cars/mpv.glb",
+      "url": "https://gta-hangzhou-v022.vercel.app/models/cars/mpv.glb",
+      "status": 200,
+      "bytes": 742984,
+      "sha256": "d17f5cdb98fa4707a5500c17e412e1ae805474d15db5db527146b3237450987c"
+    },
+    {
+      "path": "models/cars/sedan-lod1.glb",
+      "url": "https://gta-hangzhou-v022.vercel.app/models/cars/sedan-lod1.glb",
+      "status": 200,
+      "bytes": 228280,
+      "sha256": "7c02881265fe4b904ed11419498d22be0b3b886acfd67581d5b0c106deec4977"
+    },
+    {
+      "path": "models/cars/sedan.glb",
+      "url": "https://gta-hangzhou-v022.vercel.app/models/cars/sedan.glb",
+      "status": 200,
+      "bytes": 686060,
+      "sha256": "9fedbc84dc0948f2e2f95c96b0aa47918f0bbe20f077da20948778d9189bce64"
+    },
+    {
+      "path": "models/cars/suv-lod1.glb",
+      "url": "https://gta-hangzhou-v022.vercel.app/models/cars/suv-lod1.glb",
+      "status": 200,
+      "bytes": 230248,
+      "sha256": "f5a8a0f434e9a150ef44945a7ea9b573d8348ebf6490aca684149017a895ea31"
+    },
+    {
+      "path": "models/cars/suv.glb",
+      "url": "https://gta-hangzhou-v022.vercel.app/models/cars/suv.glb",
+      "status": 200,
+      "bytes": 706036,
+      "sha256": "63de3e8c12bc2c23caf96e6884fed1ceb31868b3f47711bff3ea422b04430a8b"
+    },
+    {
+      "path": "models/cars/taxi-lod1.glb",
+      "url": "https://gta-hangzhou-v022.vercel.app/models/cars/taxi-lod1.glb",
+      "status": 200,
+      "bytes": 236740,
+      "sha256": "4d607f6a45aa47e5156aea2738fa015baa79caeab59917e94a1f9072b9594f85"
+    },
+    {
+      "path": "models/cars/taxi.glb",
+      "url": "https://gta-hangzhou-v022.vercel.app/models/cars/taxi.glb",
+      "status": 200,
+      "bytes": 727384,
+      "sha256": "7e0799d2a385cc5b749400785c33e7949e0597bb70bdaa9a0c4e8653eb16b66f"
+    },
+    {
+      "path": "models/cars/truck-lod1.glb",
+      "url": "https://gta-hangzhou-v022.vercel.app/models/cars/truck-lod1.glb",
+      "status": 200,
+      "bytes": 247992,
+      "sha256": "c212253ad8a00b396be113bdb7ecdb4a34f28aa956eed06d96242aba97861458"
+    },
+    {
+      "path": "models/cars/truck.glb",
+      "url": "https://gta-hangzhou-v022.vercel.app/models/cars/truck.glb",
+      "status": 200,
+      "bytes": 737048,
+      "sha256": "9e37519c9b39610601f19d59910cc29e5923878486dbce2a74845fc81700d9ed"
+    },
+    {
+      "path": "models/fp-arms/arm.glb",
+      "url": "https://gta-hangzhou-v022.vercel.app/models/fp-arms/arm.glb",
+      "status": 200,
+      "bytes": 605372,
+      "sha256": "784a8bc8aab581cf4190d354a69450f282af95121d4c6c356287407c4a2a57a9"
+    },
+    {
+      "path": "models/meshy/boat-row-75-lod.glb",
+      "url": "https://gta-hangzhou-v022.vercel.app/models/meshy/boat-row-75-lod.glb",
+      "status": 200,
+      "bytes": 1271132,
+      "sha256": "d5a658afc5d6f100d5dc8b6ed452d2e42f050febde55800097054e31826dff89"
+    },
+    {
+      "path": "models/meshy/boat-row-75.glb",
+      "url": "https://gta-hangzhou-v022.vercel.app/models/meshy/boat-row-75.glb",
+      "status": 200,
+      "bytes": 64350828,
+      "sha256": "ca8da4aea08a259149d9e74c1aaf45704578373d0bb70d86219a488cd072a3a1"
+    },
+    {
+      "path": "models/meshy/bus-75hq.glb",
+      "url": "https://gta-hangzhou-v022.vercel.app/models/meshy/bus-75hq.glb",
+      "status": 200,
+      "bytes": 33421556,
+      "sha256": "1239c69dde5594161d7a15d9ce01e6465b55e4fd968a0d943257a70116f06c0e"
+    },
+    {
+      "path": "models/meshy/motorcycle-75hq.glb",
+      "url": "https://gta-hangzhou-v022.vercel.app/models/meshy/motorcycle-75hq.glb",
+      "status": 200,
+      "bytes": 37479108,
+      "sha256": "f01a505eb2c400d0555d86ceb2bb109db4e767726d5b696c8169f195d4593f39"
+    },
+    {
+      "path": "models/meshy/mpv-75.glb",
+      "url": "https://gta-hangzhou-v022.vercel.app/models/meshy/mpv-75.glb",
+      "status": 200,
+      "bytes": 3361380,
+      "sha256": "c208e8074e266bb5a84212afdb2f14d12da411fa9068bd1dad92352c76d11949"
+    },
+    {
+      "path": "models/meshy/pagoda-baita-75.glb",
+      "url": "https://gta-hangzhou-v022.vercel.app/models/meshy/pagoda-baita-75.glb",
+      "status": 200,
+      "bytes": 4943660,
+      "sha256": "608002ba55c612af107358f65d0b7f64358e3901334af0055e11b955af4fa396"
+    },
+    {
+      "path": "models/meshy/pagoda-baochu-75lp.glb",
+      "url": "https://gta-hangzhou-v022.vercel.app/models/meshy/pagoda-baochu-75lp.glb",
+      "status": 200,
+      "bytes": 2739196,
+      "sha256": "f65ff809a54d89694efdb1894a7bab95b6d8d8988a73360f4d5f4ef5441506aa"
+    },
+    {
+      "path": "models/meshy/pagoda-leifeng-75lp.glb",
+      "url": "https://gta-hangzhou-v022.vercel.app/models/meshy/pagoda-leifeng-75lp.glb",
+      "status": 200,
+      "bytes": 10347772,
+      "sha256": "8b0d11175bb266b1cc6d02cdbdacb48008857019dd36041ac044599ac0035612"
+    },
+    {
+      "path": "models/meshy/pagoda-liuhe-75lp.glb",
+      "url": "https://gta-hangzhou-v022.vercel.app/models/meshy/pagoda-liuhe-75lp.glb",
+      "status": 200,
+      "bytes": 5449820,
+      "sha256": "0bc66434e82b1a0ae0ce1d6464e5d040993382da60f43e9755eff880167a9980"
+    },
+    {
+      "path": "models/meshy/pav-hex-75lp.glb",
+      "url": "https://gta-hangzhou-v022.vercel.app/models/meshy/pav-hex-75lp.glb",
+      "status": 200,
+      "bytes": 4543600,
+      "sha256": "9dddf66363155406fdf61b07bb71788dc74de96204cb21e627256a579012b0a7"
+    },
+    {
+      "path": "models/meshy/pav-huxinting-75lp.glb",
+      "url": "https://gta-hangzhou-v022.vercel.app/models/meshy/pav-huxinting-75lp.glb",
+      "status": 200,
+      "bytes": 12870664,
+      "sha256": "3f0c1cbb4def8a4f23f10c384d1c802584b5268f9811c107d35e0fc9f317c4da"
+    },
+    {
+      "path": "models/meshy/pav-square-75lp.glb",
+      "url": "https://gta-hangzhou-v022.vercel.app/models/meshy/pav-square-75lp.glb",
+      "status": 200,
+      "bytes": 4244364,
+      "sha256": "f3077dc72669409dc0d59807f3e4e732dcf3f8b85214c856205db1c0b3217734"
+    },
+    {
+      "path": "models/meshy/ped-t3-running.glb",
+      "url": "https://gta-hangzhou-v022.vercel.app/models/meshy/ped-t3-running.glb",
+      "status": 200,
+      "bytes": 3721336,
+      "sha256": "cd76f8f66ec89602ce79554faf880ce1d1f73d8e033fe2b8bdd5ef1a6815988a"
+    },
+    {
+      "path": "models/meshy/ped-t3-walking.glb",
+      "url": "https://gta-hangzhou-v022.vercel.app/models/meshy/ped-t3-walking.glb",
+      "status": 200,
+      "bytes": 3741544,
+      "sha256": "9c19a3ff372ae0857e9fb5c933654050d1c6ae6a72a4e17e9bb89b6a90b930aa"
+    },
+    {
+      "path": "models/meshy/sedan-75.glb",
+      "url": "https://gta-hangzhou-v022.vercel.app/models/meshy/sedan-75.glb",
+      "status": 200,
+      "bytes": 3255820,
+      "sha256": "f1cb961b6bd372d60cbc8ba422f222275d2b4c7e552a4c58753ad9f2cbed760d"
+    },
+    {
+      "path": "models/meshy/suv-75.glb",
+      "url": "https://gta-hangzhou-v022.vercel.app/models/meshy/suv-75.glb",
+      "status": 200,
+      "bytes": 3795268,
+      "sha256": "cdfbf0eaa77d1b3afff352f7abde739bc393271c7763f15cbc4c80dd34b487ed"
+    },
+    {
+      "path": "models/meshy/taxi-75.glb",
+      "url": "https://gta-hangzhou-v022.vercel.app/models/meshy/taxi-75.glb",
+      "status": 200,
+      "bytes": 3651504,
+      "sha256": "79bbcf3aa09ff21ccad38cbdecb0357ca8087af79bbb2f477758a9705e783744"
+    },
+    {
+      "path": "models/meshy/tree-camphor-75lp.glb",
+      "url": "https://gta-hangzhou-v022.vercel.app/models/meshy/tree-camphor-75lp.glb",
+      "status": 200,
+      "bytes": 1770944,
+      "sha256": "ceddf89a3f828ee0c169b9d088008963cbbf4edace8bbf0d1ce1fbe17b4507f8"
+    },
+    {
+      "path": "models/meshy/tree-cedar-75lp.glb",
+      "url": "https://gta-hangzhou-v022.vercel.app/models/meshy/tree-cedar-75lp.glb",
+      "status": 200,
+      "bytes": 2032096,
+      "sha256": "477020084eef054d125c74451e4a97b86a5dca4e7d8fc6a1ff9827e31267eca4"
+    },
+    {
+      "path": "models/meshy/tree-maple-75lp.glb",
+      "url": "https://gta-hangzhou-v022.vercel.app/models/meshy/tree-maple-75lp.glb",
+      "status": 200,
+      "bytes": 1768724,
+      "sha256": "a26d1bbc606dd760d2307807777adfe333655f24b37e3638254a513604b04d1d"
+    },
+    {
+      "path": "models/meshy/tree-osmanthus-75lp.glb",
+      "url": "https://gta-hangzhou-v022.vercel.app/models/meshy/tree-osmanthus-75lp.glb",
+      "status": 200,
+      "bytes": 1599900,
+      "sha256": "ba17d5203fcb4d7dbdc9790e33a51edd403ee8c6863f277236d72e9b59133ce5"
+    },
+    {
+      "path": "models/meshy/tree-peach-75.glb",
+      "url": "https://gta-hangzhou-v022.vercel.app/models/meshy/tree-peach-75.glb",
+      "status": 200,
+      "bytes": 7956560,
+      "sha256": "6a3a3d153a18fbc5e35d911f9707c38ba5aa1d9ce3e4db57d6bbf142ed671f42"
+    },
+    {
+      "path": "models/meshy/tree-willow-75lp.glb",
+      "url": "https://gta-hangzhou-v022.vercel.app/models/meshy/tree-willow-75lp.glb",
+      "status": 200,
+      "bytes": 2555480,
+      "sha256": "03549c959aed86c00896305d67868fb6413f1bb93ecc9740a214dceadd902c91"
+    },
+    {
+      "path": "models/meshy/truck-75.glb",
+      "url": "https://gta-hangzhou-v022.vercel.app/models/meshy/truck-75.glb",
+      "status": 200,
+      "bytes": 2907996,
+      "sha256": "480adb38091e51c05e8c87d2c89d8c94fa60944d6447b71a4ba36269a3d075d7"
+    },
+    {
+      "path": "models/ped/ped.glb",
+      "url": "https://gta-hangzhou-v022.vercel.app/models/ped/ped.glb",
+      "status": 200,
+      "bytes": 1447328,
+      "sha256": "3a5c09fc588cffd8d0ef42e83499d719fc07b7f389a54238a33fc55e6af42b38"
+    },
+    {
+      "path": "models/trees/araucaria-card.json",
+      "url": "https://gta-hangzhou-v022.vercel.app/models/trees/araucaria-card.json",
+      "status": 200,
+      "bytes": 81,
+      "sha256": "651f9aa26d19a75d747b0c1572805fd63dc704e73d882b3085d15a5c0c8a8621"
+    },
+    {
+      "path": "models/trees/araucaria-front.png",
+      "url": "https://gta-hangzhou-v022.vercel.app/models/trees/araucaria-front.png",
+      "status": 200,
+      "bytes": 265640,
+      "sha256": "59ddb618154d4c1b525c368849f258228dc58169df351d2550367d3ed00979f4"
+    },
+    {
+      "path": "models/trees/araucaria-near.glb",
+      "url": "https://gta-hangzhou-v022.vercel.app/models/trees/araucaria-near.glb",
+      "status": 200,
+      "bytes": 870808,
+      "sha256": "4b1e8337c47ec1002c06a198d05af01c2d56204897275a8c9ad450ef9f7a9131"
+    },
+    {
+      "path": "models/trees/araucaria-side.png",
+      "url": "https://gta-hangzhou-v022.vercel.app/models/trees/araucaria-side.png",
+      "status": 200,
+      "bytes": 265516,
+      "sha256": "329d8f63c7cf3ff6854761756ff72d2fb58b3772d793ca7d55bcf223a9f1d845"
+    },
+    {
+      "path": "models/trees/araucaria-top.png",
+      "url": "https://gta-hangzhou-v022.vercel.app/models/trees/araucaria-top.png",
+      "status": 200,
+      "bytes": 195614,
+      "sha256": "5a090b7ae35e61b793b044a1ac67502ed9bc71ab43594943a7b0ae70fc87dde5"
+    },
+    {
+      "path": "models/trees/banyan-card.json",
+      "url": "https://gta-hangzhou-v022.vercel.app/models/trees/banyan-card.json",
+      "status": 200,
+      "bytes": 80,
+      "sha256": "78d440575cb6b2e2cc5356be5139496d670ef46b15cdbdcdb65baf4cc2d9d1f1"
+    },
+    {
+      "path": "models/trees/banyan-front.png",
+      "url": "https://gta-hangzhou-v022.vercel.app/models/trees/banyan-front.png",
+      "status": 200,
+      "bytes": 424346,
+      "sha256": "b73ad0aa2b1c1a01c55715530f30718c6e35e7b09c4bf6fa7027d2c6204073e8"
+    },
+    {
+      "path": "models/trees/banyan-near.glb",
+      "url": "https://gta-hangzhou-v022.vercel.app/models/trees/banyan-near.glb",
+      "status": 200,
+      "bytes": 1073412,
+      "sha256": "a7a614a267e047dd67bceeea964beaaa768f8ab32eb6f7811efbbb4591b4dba6"
+    },
+    {
+      "path": "models/trees/banyan-side.png",
+      "url": "https://gta-hangzhou-v022.vercel.app/models/trees/banyan-side.png",
+      "status": 200,
+      "bytes": 441203,
+      "sha256": "2737b34ea08a6aa7495d41c43c30f26826d25a81af1356ad07b1f5ae2f1db392"
+    },
+    {
+      "path": "models/trees/banyan-top.png",
+      "url": "https://gta-hangzhou-v022.vercel.app/models/trees/banyan-top.png",
+      "status": 200,
+      "bytes": 463986,
+      "sha256": "f4428d9a0efa2a4f6b0553d2e24fdbd3c7683be5967b96cca31062e2c729abc9"
+    },
+    {
+      "path": "models/trees/bauhinia-card.json",
+      "url": "https://gta-hangzhou-v022.vercel.app/models/trees/bauhinia-card.json",
+      "status": 200,
+      "bytes": 80,
+      "sha256": "d61fb1b0447d1f46b9770e567afdb714242b201a9279badb5ebe9a3cb1a9391a"
+    },
+    {
+      "path": "models/trees/bauhinia-front.png",
+      "url": "https://gta-hangzhou-v022.vercel.app/models/trees/bauhinia-front.png",
+      "status": 200,
+      "bytes": 367516,
+      "sha256": "fb4757c2614397cd50918f4a264273acd7845781b8b5200d8b75138cef211958"
+    },
+    {
+      "path": "models/trees/bauhinia-near.glb",
+      "url": "https://gta-hangzhou-v022.vercel.app/models/trees/bauhinia-near.glb",
+      "status": 200,
+      "bytes": 856040,
+      "sha256": "f750e61704ff9f089836766619c53fb088ddaf3e7aed3a073b369b57bb501538"
+    },
+    {
+      "path": "models/trees/bauhinia-side.png",
+      "url": "https://gta-hangzhou-v022.vercel.app/models/trees/bauhinia-side.png",
+      "status": 200,
+      "bytes": 417277,
+      "sha256": "c5d0a1d53cf681304892797153f29bbae7d92eac491bcde8c1fa2aac9f335ebe"
+    },
+    {
+      "path": "models/trees/bauhinia-top.png",
+      "url": "https://gta-hangzhou-v022.vercel.app/models/trees/bauhinia-top.png",
+      "status": 200,
+      "bytes": 415165,
+      "sha256": "ff368ce5d4465e6244d59c361c2150c615fdca7b10ad06c60b7f16fe3a543679"
+    },
+    {
+      "path": "models/trees/flame-card.json",
+      "url": "https://gta-hangzhou-v022.vercel.app/models/trees/flame-card.json",
+      "status": 200,
+      "bytes": 94,
+      "sha256": "942a2c891b5ed9086e365e8881aea8af32deb42a73c113380f6d9aec5939dc7c"
+    },
+    {
+      "path": "models/trees/flame-front.png",
+      "url": "https://gta-hangzhou-v022.vercel.app/models/trees/flame-front.png",
+      "status": 200,
+      "bytes": 346527,
+      "sha256": "fab637bcd9cb4cd16b0320b4d4d21198d2f8a873842034f544114aa3916e4dd8"
+    },
+    {
+      "path": "models/trees/flame-near.glb",
+      "url": "https://gta-hangzhou-v022.vercel.app/models/trees/flame-near.glb",
+      "status": 200,
+      "bytes": 949980,
+      "sha256": "edbd19dd2ec91016e2a6298023dfbef5b03598f436364e606613dbeea4ec119a"
+    },
+    {
+      "path": "models/trees/flame-side.png",
+      "url": "https://gta-hangzhou-v022.vercel.app/models/trees/flame-side.png",
+      "status": 200,
+      "bytes": 403829,
+      "sha256": "7dd25d535fe332467e993fccd3052f296859c2ac2c952378c8aa47208393922e"
+    },
+    {
+      "path": "models/trees/flame-top.png",
+      "url": "https://gta-hangzhou-v022.vercel.app/models/trees/flame-top.png",
+      "status": 200,
+      "bytes": 458272,
+      "sha256": "0e47a8282eec8150777b6652bc513d21c848a4c0fa73793ff9ab1949b675588e"
+    },
+    {
+      "path": "models/trees/mango-card.json",
+      "url": "https://gta-hangzhou-v022.vercel.app/models/trees/mango-card.json",
+      "status": 200,
+      "bytes": 80,
+      "sha256": "cf77ee7989db69d75bc11a9a083d4f2d3bfe85b647ce1779afc87e71ff144824"
+    },
+    {
+      "path": "models/trees/mango-front.png",
+      "url": "https://gta-hangzhou-v022.vercel.app/models/trees/mango-front.png",
+      "status": 200,
+      "bytes": 369071,
+      "sha256": "b3307f8a0c006a14f60e7d41ff634f13235a9dfe3f8b16e86f8336c936bcfc16"
+    },
+    {
+      "path": "models/trees/mango-near.glb",
+      "url": "https://gta-hangzhou-v022.vercel.app/models/trees/mango-near.glb",
+      "status": 200,
+      "bytes": 844312,
+      "sha256": "58ada6e895d0ea9fe01e3668176996f558a33b713c53716a74b882357dbb61bd"
+    },
+    {
+      "path": "models/trees/mango-side.png",
+      "url": "https://gta-hangzhou-v022.vercel.app/models/trees/mango-side.png",
+      "status": 200,
+      "bytes": 396219,
+      "sha256": "6aef001ec0f3eb94e8fb5d96466998e6093caee17d96c80ee814912566155349"
+    },
+    {
+      "path": "models/trees/mango-top.png",
+      "url": "https://gta-hangzhou-v022.vercel.app/models/trees/mango-top.png",
+      "status": 200,
+      "bytes": 334726,
+      "sha256": "bf054f3fb9ad053ca7ec10e67a272ed9493aedcb573b8332091a22f27a57559b"
+    },
+    {
+      "path": "terrain.bin",
+      "url": "https://gta-hangzhou-v022.vercel.app/terrain.bin",
+      "status": 200,
+      "bytes": 4895858,
+      "sha256": "7fe6a8a2fb63115dcd512b3c94504af65467cd6c936d20a0625529662032eff0"
+    },
+    {
+      "path": "terrain.json",
+      "url": "https://gta-hangzhou-v022.vercel.app/terrain.json",
+      "status": 200,
+      "bytes": 279,
+      "sha256": "758ca067f97cf31034d4f8fdfb6bde6cc8ce9c33c6f3bb195603e85092ff1d19"
+    },
+    {
+      "path": "water.bin",
+      "url": "https://gta-hangzhou-v022.vercel.app/water.bin",
+      "status": 200,
+      "bytes": 1222400,
+      "sha256": "6489ccf171a0c784b2c6d724647c60ef43bb828e5a8329c12d11c3f8151ca294"
+    }
+  ]
+}
