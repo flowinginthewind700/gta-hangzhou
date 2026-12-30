@@ -1,0 +1,18 @@
+{
+ "cell": 8.0,
+ "x0": -6400,
+ "z0": -5056,
+ "nx": 1600,
+ "nz": 1528,
+ "scale": 0.1,
+ "waterY": -0.8,
+ "base": 8.5,
+ "water": {
+  "cell": 4.0,
+  "w": 3200,
+  "h": 3056,
+  "rowBytes": 400
+ },
+ "max": 229.6,
+ "source": "AWS Terrain Tiles (Terrarium z14, SRTM/open DEM composite)"
+}
